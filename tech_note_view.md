@@ -1,3 +1,8 @@
+# 기술기록(View)
+
+[![GPL2](https://img.shields.io/badge/license-GPL2-yellowgreen.svg)](https://github.com/parkkw09/parkSync/edit/master/LICENSE)
+
+```
 #android #view 1
 원래 코틀린 기록에 다 적으려 했으나 최근들어 코틀린 이슈보다는 뷰 이슈가 많이 지고 있다.
 UI개발자의 운명인가?
@@ -10,3 +15,4 @@ UI개발자의 운명인가?
 6. 셀렉트된 뷰페이저 아이템 이외의 아이템은 어떻게 제어 해야 하는가?
 아.. 일많다^^
 2019.05.08
+```
