@@ -1,5 +1,1 @@
-[Facebook](https://www.facebook.com/parkkw09/)
-[Instagram](https://www.instagram.com/parkkw09/)
-[Twitter](https://twitter.com/parkkw09/)
-[Naverblog](https://parkkw09.blog.me/)
-[Tistory](https://parkpt09.tistory.com/)
+.
